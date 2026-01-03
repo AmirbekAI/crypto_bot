@@ -1,0 +1,25 @@
+# fly.toml app configuration file generated for crypto-bot
+#
+# See https://fly.io/docs/reference/configuration/ for information about how to use this file.
+
+app = "crypto-bot-dvyx9w"
+primary_region = "iad"
+
+[build]
+
+[env]
+  # Non-sensitive default values
+  CHECK_INTERVAL = "60"
+  MIN_PRICE_DIFFERENCE = "1.0"
+
+# Secrets (sensitive data) should be set via: flyctl secrets set KEY=VALUE
+# Required secrets:
+# - TELEGRAM_BOT_TOKEN
+# Optional secrets:
+# - BINANCE_API_KEY
+# - BINANCE_API_SECRET
+# - COINBASE_API_KEY
+
+[experimental]
+  auto_rollback = true
+
